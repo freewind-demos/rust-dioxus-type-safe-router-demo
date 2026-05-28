@@ -1,0 +1,6 @@
+[application]
+name = "rust-dioxus-type-safe-router-demo"
+default_platform = "web"
+
+[web.app]
+title = "Dioxus 类型安全路由 Demo"
