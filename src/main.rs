@@ -1,7 +1,5 @@
-// 引入 Dioxus 预导入
+// 引入 Dioxus 预导入（0.7 起 Router 类型已并入 prelude，需启用 router feature）
 use dioxus::prelude::*;
-// 引入 Router 相关类型：Routable、Router、Link
-use dioxus_router::prelude::*;
 
 // 程序入口
 fn main() {

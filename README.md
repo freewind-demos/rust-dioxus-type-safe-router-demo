@@ -9,8 +9,9 @@
 ### 环境要求
 
 - Rust 稳定版 + Cargo
+- **Dioxus 0.7** + **dx CLI 0.7.x**
 - `wasm32-unknown-unknown` 目标
-- Dioxus CLI（推荐）
+- 依赖 `dioxus` 的 `router` feature（0.7 起 Router 并入主 crate，无需单独 `dioxus-router`）
 
 ### 运行
 
